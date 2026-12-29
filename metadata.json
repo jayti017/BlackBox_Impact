@@ -1,0 +1,6 @@
+{
+  "name": "BlackBoxImpact",
+  "description": "Flight recorder for AI agents and static code change-impact analyzer with impact-aware step replay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
