@@ -2,7 +2,7 @@
 
 Unified developer-infrastructure workspace combining an **Agent Black Box** flight recorder with **CodeImpact AI** static blast-radius analysis.
 
-**DEMO:** [https://ais-pre-eluod2tipnjzy4jnneteim-675859322485.asia-southeast1.run.app](https://ais-pre-eluod2tipnjzy4jnneteim-675859322485.asia-southeast1.run.app) *(Sign in with Google to try the starter workspace or import a public GitHub repo.)*
+**DEMO:** [https://blackboximpact.ai.studio/](https://blackboximpact.ai.studio/) *(Sign in with Google to try the starter workspace or import a public GitHub repo.)*
 
 ## Features
 
